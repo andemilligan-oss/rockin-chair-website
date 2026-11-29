@@ -93,3 +93,20 @@
 .contact-form .form-status{margin:14px 0 0;min-height:1.5em;font-size:13px;text-align:left}
 @media(max-width:900px){.contact-layout{grid-template-columns:minmax(0,1fr);gap:38px}.contact-social{margin-top:30px;max-width:100%}.contact-intro{max-width:620px}.booking .contact-intro h2{font-size:clamp(52px,8vw,78px)}}
 @media(max-width:600px){.contact-grid{grid-template-columns:minmax(0,1fr);row-gap:19px}.contact-form .field-wide{grid-column:1}.contact-form .contact-submit{width:100%}.booking .contact-intro h2{font-size:clamp(46px,11vw,66px)}.booking.section{padding-block:76px}.contact-layout{gap:32px}}
+
+/* Merch – responsive product gallery */
+.merch-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,75px);align-items:center}
+.merch-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.merch-photo{margin:0;position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--border)}
+.merch-photo img{width:100%;height:auto;display:block}
+.merch-photo-price{position:absolute;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--orange-light);font:700 clamp(14px,2.4vw,28px)/1 var(--display);border:1px solid var(--orange)}
+.merch-photo-first .merch-photo-price{left:6%;top:60.3%;width:33.5%;height:12.2%}
+.merch-photo-second .merch-photo-price{left:0;top:65.5%;width:37.5%;height:12.4%}
+.merch-info h3{font:600 clamp(25px,3vw,40px)/1.1 var(--display);margin:0 0 15px;text-transform:uppercase}
+.merch-price{font:600 clamp(42px,5vw,65px)/1 var(--display);color:var(--orange);margin-bottom:20px}
+.merch-price small{font:500 14px var(--body);color:var(--muted)}
+.merch-options{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin:25px 0 18px}
+.merch-options label{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:700}
+.merch-options select,.merch-options input{width:100%;min-width:0;padding:12px;background:var(--surface);color:var(--cream);border:1px solid var(--border);font:inherit}
+.merch-form button{border:0;cursor:pointer}.merch-note{color:var(--muted);font-size:13px;margin-top:18px}
+@media(max-width:900px){.merch-layout{grid-template-columns:1fr}.merch-gallery{max-width:650px}}

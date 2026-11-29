@@ -40,7 +40,7 @@ if (formular) {
     status.textContent = 'Die Anfrage wird gesendet …';
     try {
       const felder = new FormData();
-      felder.append('_subject', 'Buchungsanfrage Rockin’ Chair');
+      felder.append('_subject', formular.elements.namedItem('_subject').value);
       felder.append('_template', 'table');
       felder.append('name', formular.elements.namedItem('name').value.trim());
       felder.append('email', formular.elements.namedItem('email').value.trim());
@@ -57,11 +57,26 @@ if (formular) {
         throw new Error('Versand nicht bestätigt');
       }
       formular.reset();
+      formular.elements.namedItem('_subject').value = 'Buchungsanfrage Rockin’ Chair';
       status.textContent = 'Deine Anfrage wurde übermittelt. Vielen Dank!';
     } catch (fehler) {
       status.textContent = 'Die Anfrage konnte nicht gesendet werden. Bitte versuche es erneut oder nutze Instagram.';
     } finally {
       schaltflaeche.disabled = false;
     }
+  });
+}
+
+const merchForm = document.querySelector('#merch-form');
+if (merchForm && formular) {
+  merchForm.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!merchForm.reportValidity()) return;
+    const size = document.querySelector('#merch-size').value;
+    const quantity = document.querySelector('#merch-quantity').value;
+    formular.elements.namedItem('_subject').value = 'T-Shirt-Anfrage Rockin’ Chair';
+    formular.elements.namedItem('nachricht').value = 'Hallo Rockin’ Chair! Ich interessiere mich für ' + quantity + ' T-Shirt(s) in Größe ' + size + ' (10 € pro Stück). Bitte meldet euch zur Verfügbarkeit und Abwicklung.';
+    document.querySelector('#kontakt').scrollIntoView({behavior:'smooth'});
+    document.querySelector('#anfrage-name').focus({preventScroll:true});
   });
 }
