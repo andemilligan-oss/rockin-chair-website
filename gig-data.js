@@ -552,27 +552,6 @@ window.ROCKIN_GIGS = [
     ]
   },
   {
-    "id": "speicher",
-    "name": "Speicher No. 1",
-    "town": "Hoyerswerda",
-    "address": "Am Speicher 1",
-    "lat": 51.4571,
-    "lng": 14.2672,
-    "precision": "approx",
-    "type": "Musikclub",
-    "geoSource": "https://speicherno1.de/",
-    "gigs": [
-      {
-        "date": "2026-12-09",
-        "source": "Terminplan"
-      },
-      {
-        "date": "2026-12-08",
-        "source": "Terminplan"
-      }
-    ]
-  },
-  {
     "id": "paddy",
     "name": "Paddy Foley’s Irish Pub",
     "town": "Dresden",
