@@ -750,7 +750,7 @@ window.ROCKIN_GIGS = [
   },
   {
     "id": "frauwalde",
-    "name": "Frauwalde",
+    "name": "Frauwalde – Zuordnung offen",
     "town": "Frauwalde, Großkmehlen",
     "address": "",
     "lat": 51.38806,
@@ -762,7 +762,9 @@ window.ROCKIN_GIGS = [
       {
         "date": "2026-08-29",
         "time": "21:00–23:00",
-        "source": "Terminplan"
+        "source": "Terminplan",
+        "pending": true,
+        "note": "Auftritt bestätigt; Zuordnung zur Feuerwehr oder zum Dorfkrug noch offen. Nicht zusätzlich gezählt."
       }
     ]
   },
@@ -843,21 +845,130 @@ window.ROCKIN_GIGS = [
   },
   {
     "id": "ponickau",
-    "name": "Dorffest Ponickau",
+    "name": "Ponickau",
     "town": "Ponickau, Thiendorf",
     "address": "",
     "lat": 51.34208,
     "lng": 13.77268,
     "precision": "town",
-    "type": "Fest",
+    "type": "Veranstaltung",
     "geoSource": "https://mapcarta.com/de/18051138",
     "gigs": [
+      {
+        "slot": "ponickau-1",
+        "date": "",
+        "source": "Band bestätigt"
+      },
+      {
+        "slot": "ponickau-2",
+        "date": "",
+        "source": "Band bestätigt"
+      },
       {
         "date": "2025-09-14",
         "time": "13:00–15:00",
         "note": "Festumzug (Mottowagen); Bandauftritt noch zu bestätigen.",
         "source": "Terminplan · prüfen",
         "pending": true
+      }
+    ]
+  },
+  {
+    "id": "groeditz",
+    "name": "Gröditz",
+    "town": "Gröditz, Landkreis Meißen",
+    "address": "",
+    "lat": 51.41405,
+    "lng": 13.44868,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/2917187/groeditz.html",
+    "gigs": [
+      {
+        "slot": "groeditz-1",
+        "date": "",
+        "source": "Band bestätigt"
+      },
+      {
+        "slot": "groeditz-2",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "frauwalde-feuerwehr",
+    "name": "Feuerwehr Frauwalde",
+    "town": "Frauwalde, Großkmehlen",
+    "address": "Am Stützpunkt / Dorfstraße",
+    "lat": 51.38806,
+    "lng": 13.71056,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://germany-streets.openalfa.com/streets/am-stuetzpunkt-01990-ortrand-frauwalde-grosskmehlen",
+    "archiveNote": "Terminplan: 29.08.2026, 21–23 Uhr – Zuordnung Feuerwehr/Dorfkrug noch offen.",
+    "gigs": [
+      {
+        "slot": "frauwalde-feuerwehr-1",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "frauwalde-dorfkrug",
+    "name": "Dorfkrug Frauwalde",
+    "town": "Frauwalde, Großkmehlen",
+    "address": "Dorfstraße 23",
+    "lat": 51.3860625,
+    "lng": 13.7113125,
+    "precision": "approx",
+    "type": "Gaststätte",
+    "geoSource": "https://www.dasoertliche.de/Themen/Dorfkrug-Frauwalde-Frauwalde-Dorfstr",
+    "archiveNote": "Terminplan: 29.08.2026, 21–23 Uhr – Zuordnung Feuerwehr/Dorfkrug noch offen.",
+    "gigs": [
+      {
+        "slot": "frauwalde-dorfkrug-1",
+        "date": "",
+        "source": "Band bestätigt",
+        "note": "Archivhinweis: Konzertvideo aus Februar 2023; genaues Datum offen."
+      }
+    ]
+  },
+  {
+    "id": "tettau",
+    "name": "Tettau",
+    "town": "Tettau bei Ortrand, Brandenburg",
+    "address": "",
+    "lat": 51.4314,
+    "lng": 13.7306,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://mapcarta.com/25440954",
+    "gigs": [
+      {
+        "slot": "tettau-1",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "sacka-woodstock",
+    "name": "Woodstock Festival Sacka",
+    "town": "Sacka, Thiendorf",
+    "address": "Wäldchen Sacka (ungefähre Lage)",
+    "lat": 51.28456,
+    "lng": 13.79188,
+    "precision": "town",
+    "type": "Festival",
+    "geoSource": "https://mapcarta.com/de/18030640",
+    "gigs": [
+      {
+        "slot": "sacka-woodstock-1",
+        "date": "",
+        "source": "Band bestätigt",
+        "note": "Woodstock-Festival; genauer Auftrittstermin noch offen."
       }
     ]
   }
