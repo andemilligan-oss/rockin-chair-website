@@ -844,13 +844,20 @@ window.ROCKIN_GIGS = [
     "geoSource": "https://mapcarta.com/de/18101402",
     "gigs": [
       {
+        "slot": "liega-1",
+        "date": "",
+        "source": "Band bestätigt",
+        "note": "Ein Auftritt in Liega bei Ponickau. Datum und genaue Spielstätte noch offen."
+      },
+      {
         "date": "2025-04-12",
         "time": "18:00–23:00",
-        "note": "Im Terminplan als DJ-Veranstaltung vermerkt. Bandauftritt noch zu bestätigen.",
+        "note": "Terminplan: DJ-Veranstaltung am 12.04.2025; noch nicht als Bandauftritt bestätigt und nicht zusätzlich gezählt.",
         "source": "Terminplan · prüfen",
         "pending": true
       }
-    ]
+    ],
+    "archiveNote": "Der Bandauftritt in Liega ist bestätigt. Ob er mit dem DJ-Termin vom 12.04.2025 zusammenfällt, ist noch offen."
   },
   {
     "id": "ponickau",
