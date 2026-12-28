@@ -971,5 +971,28 @@ window.ROCKIN_GIGS = [
         "note": "Woodstock-Festival; genauer Auftrittstermin noch offen."
       }
     ]
+  },
+  {
+    "id": "eiscafe-ortrand",
+    "name": "Eiscafé Ortrand",
+    "town": "Ortrand",
+    "address": "Bahnhofstraße 19",
+    "lat": 51.37535005,
+    "lng": 13.75945447,
+    "precision": "venue",
+    "type": "Eiscafé",
+    "geoSource": "https://www.auskunft.de/firma/6rxezq8c-eiscaf%C3%A9-ortrand-ortrand",
+    "gigs": [
+      {
+        "slot": "eiscafe-ortrand-1",
+        "date": "",
+        "source": "Band bestätigt"
+      },
+      {
+        "slot": "eiscafe-ortrand-2",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
   }
 ];
