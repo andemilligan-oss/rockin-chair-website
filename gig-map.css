@@ -198,3 +198,20 @@ summary{color:#d9cbb9}
 .timeline{gap:5px;padding:0 2px}.timeline-heading{display:none}.timeline-years{gap:4px;padding:1px}.timeline-year{flex:0 0 57px;min-width:57px;padding:7px 8px 6px;min-height:37px}.timeline-all{flex-basis:47px;min-width:47px}.timeline-label{font-size:.78rem}
 }
 @media(max-width:360px){.atlas-topbar{min-height:69px;gap:5px}.brand-area{min-width:105px}.brand-area h1{font-size:1.12rem}.atlas-stats{gap:8px}.atlas-stats .stat strong{font-size:1.05rem}.map-toolbar .toolbar-button{padding:6px}.map-controls .pending-label{font-size:.68rem}}
+
+/* Venue-first map: no date filters or timeline outside the individual concert card. */
+.map-main{gap:0;padding:10px 14px 14px}
+.atlas-stats{gap:clamp(28px,5vw,68px)}
+.map-controls .search{max-width:470px}
+@media(max-width:850px){.map-main{padding:8px 10px 10px}.atlas-stats{gap:22px}}
+@media(max-width:620px){
+.map-main{padding:5px 5px 6px}
+.map-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+.map-controls .pending-label{justify-content:center;gap:5px;min-width:0}
+.map-controls .pending-word{display:none}
+.map-controls .theme-button{min-width:0}
+.map-controls .region-button,.map-controls .theme-button{font-size:.69rem;padding:5px 3px}
+.atlas-full .leaflet-control-zoom{margin-top:91px}
+.overlay-panel,.venues-pane.overlay-panel,.detail-overlay{max-height:min(56dvh,calc(100% - 96px))}
+.atlas-stats{gap:16px}
+}
