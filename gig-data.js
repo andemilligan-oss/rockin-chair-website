@@ -1058,7 +1058,7 @@ window.ROCKIN_GIGS = [
   },
   {
     "id": "kleinkmehlen-sportplatz",
-    "name": "Sportplatz Kleinkmehlen",
+    "name": "Sportplatz Großkmehlen",
     "town": "Großkmehlen · SV Aufbau",
     "address": "Am Viehweg 1a",
     "lat": 51.37896,
@@ -1072,7 +1072,7 @@ window.ROCKIN_GIGS = [
         "slot": "kleinkmehlen-sportplatz-1",
         "date": "",
         "source": "Handschriftliches Bandarchiv · Archivbeleg",
-        "note": "Sportfest; bisher Großkmehlen zugeordnet, jetzt dem Sportplatz zugewiesen."
+        "note": "Sportfest auf dem Sportplatz Großkmehlen."
       },
       {
         "slot": "kleinkmehlen-sportplatz-2",
