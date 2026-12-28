@@ -6,27 +6,26 @@
 <meta name="description" content="Die Konzertgeschichte von Rockin’ Chair – alle dokumentierten Auftrittsorte auf einer interaktiven Karte.">
 <meta name="theme-color" content="#18100d">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
-<link rel="stylesheet" href="gig-map.css?v=5">
+<link rel="stylesheet" href="gig-map.css?v=10">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
-<script src="gig-data.js?v=9" defer></script><script src="gig-map.js?v=5" defer></script>
+<script src="gig-data.js?v=10" defer></script><script src="gig-map.js?v=10" defer></script>
 </head>
 <body>
-<header class="topbar atlas-topbar"><div class="brand-area"><a class="brand" href="index.html">Rockin<span>’</span> Chair<span>.</span></a><span class="header-divider" aria-hidden="true"></span><h1>Auf Achse<span>.</span></h1></div><div class="atlas-stats" aria-live="polite"><span><strong id="gig-count">–</strong> Auftritte</span><span><strong id="venue-count">–</strong> Spielorte</span><span class="years-summary" id="year-range">–</span></div><div class="map-toolbar"><button id="toggle-venues" type="button" class="toolbar-button" aria-expanded="false" aria-controls="venues-drawer"><span class="toolbar-symbol" aria-hidden="true">☰</span><span>Spielorte &amp; Filter</span></button><button id="fit" type="button" class="toolbar-button fit-button" aria-label="Alle Pins zeigen" title="Alle Pins zeigen"><span class="toolbar-symbol" aria-hidden="true">⛶</span><span>Alle Pins</span></button></div></header>
-<main class="map-main">
-<div class="atlas atlas-full">
-<div class="map-pane"><div id="map" aria-label="Interaktive Auftrittskarte"></div><div id="map-fallback" hidden>Die Karte konnte nicht geladen werden. Die Auftrittsorte sind über „Spielorte &amp; Filter“ verfügbar.</div><div class="map-key"><span class="dot exact"></span> Spielort <span class="dot approximate"></span> Ungefähre Lage <span class="dot check"></span> Zu prüfen</div></div>
-<aside id="venues-drawer" class="venues-pane overlay-panel" aria-label="Spielorte und Filter" hidden>
-<div class="overlay-head"><div><h2>Spielorte</h2><span id="results" role="status"></span></div><button id="close-venues" class="close-panel" type="button" aria-label="Ortsliste schließen">×</button></div>
-<section class="filters" aria-label="Karte filtern">
+<header class="topbar atlas-topbar"><div class="brand-area"><a class="brand" href="index.html">Rockin<span>’</span> Chair<span>.</span></a><span class="header-divider" aria-hidden="true"></span><h1>Auf Achse<span>.</span></h1></div><div class="atlas-stats" aria-live="polite"><span><strong id="gig-count">–</strong> Auftritte</span><span><strong id="venue-count">–</strong> Spielorte</span><span class="years-summary" id="year-range">–</span></div><div class="map-toolbar"><button id="toggle-venues" type="button" class="toolbar-button" aria-expanded="false" aria-controls="venues-drawer"><span class="toolbar-symbol" aria-hidden="true">☰</span><span>Spielorte</span></button><button id="fit" type="button" class="toolbar-button fit-button" aria-label="Alle Pins zeigen" title="Alle Pins zeigen"><span class="toolbar-symbol" aria-hidden="true">⛶</span><span>Alle Pins</span></button></div></header>
+<section class="filters map-controls" aria-label="Karte filtern">
 <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Spielort oder Stadt suchen…" aria-label="Spielort oder Stadt suchen"></label>
 <label class="year-label">Jahr <select id="year"><option value="">Alle Jahre</option></select></label>
-<label class="pending-label"><input id="pending" type="checkbox"> Ungeprüfte Einträge anzeigen</label>
-</section>
-<details class="archive-info"><summary>2 Datumsnotizen ohne eindeutigen Spielort · zu prüfen</summary><p>Diese handschriftlichen Hinweise sind noch nicht als bestätigte Auftritte gezählt. Sobald Ort oder Zuordnung geklärt sind, können sie ergänzt werden.</p><ul><li>22.06.2019 – Ort nicht angegeben, Datum mit Fragezeichen.</li><li>12.05.2019 – Ort nicht eindeutig zugeordnet, Datum mit Fragezeichen.</li></ul><p>Die unsicheren Hinweise für Döllingen, das Freibad Ortrand, Dresden und den Raum Görlitz sind über „Ungeprüfte Einträge anzeigen“ auf der Karte sichtbar.</p></details>
+<label class="pending-label"><input id="pending" type="checkbox"> Ungeprüfte anzeigen</label>
+<button id="region" type="button" class="toolbar-button region-button" title="Dresden und Ortrand vergrößern">Dresden–Ortrand</button></section>
+<main class="map-main">
+<div class="atlas atlas-full">
+<div class="map-pane"><div id="map" aria-label="Interaktive Auftrittskarte"></div><div id="map-fallback" hidden>Die Karte konnte nicht geladen werden. Die Auftrittsorte sind über „Spielorte“ verfügbar.</div><div class="map-key"><span class="dot exact"></span> Spielort <span class="dot approximate"></span> Ungefähre Lage <span class="dot check"></span> Zu prüfen <span class="pin-explain">Feine Linien: nahe Pins aufgefächert</span></div></div>
+<aside id="venues-drawer" class="venues-pane overlay-panel" aria-label="Spielorte und Filter" hidden>
+<div class="overlay-head"><div><h2>Spielorte</h2><span id="results" role="status"></span></div><button id="close-venues" class="close-panel" type="button" aria-label="Ortsliste schließen">×</button></div>
+
+<details class="archive-info"><summary>2 Datumsnotizen ohne eindeutigen Spielort · zu prüfen</summary><p>Diese handschriftlichen Hinweise sind noch nicht als bestätigte Auftritte gezählt. Sobald Ort oder Zuordnung geklärt sind, können sie ergänzt werden.</p><ul><li>22.06.2019 – Ort nicht angegeben, Datum mit Fragezeichen.</li><li>12.05.2019 – Ort nicht eindeutig zugeordnet, Datum mit Fragezeichen.</li></ul><p>Die unsicheren Hinweise für Döllingen, das Freibad Ortrand und den Raum Görlitz sind über „Ungeprüfte anzeigen“ auf der Karte sichtbar.</p></details>
 <div id="venue-list"></div>
-<details class="archive-info"><summary>Über das Archiv</summary><p>Stand: 28.12.2026 · Archiv seit 2018, soweit dokumentiert. Vergangene Terminplaneinträge sind keine unabhängige Bestätigung. Ortsmarkierungen ohne genaue Spielstätte sind als ungefähre Lage gekennzeichnet. Bestätigte Auftritte ohne Datum sind enthalten; der Jahresfilter zeigt nur datierte Auftritte. Die Jahre 2018–2024 sind noch nicht vollständig erfasst.</p><a href="index.html">Zur Band-Website</a></details>
+<details class="archive-info"><summary>Über das Archiv</summary><p>Stand: 28.12.2026 · Archiv seit 2018, soweit dokumentiert. Vergangene Terminplaneinträge sind keine unabhängige Bestätigung. Ortsmarkierungen ohne genaue Spielstätte sind als ungefähre Lage gekennzeichnet. Bestätigte Auftritte ohne Datum sind enthalten; der Jahresfilter zeigt alle Auftritte mit bekanntem Jahr. Die Jahre 2018–2024 sind noch nicht vollständig erfasst.</p><a href="index.html">Zur Band-Website</a></details>
 </aside>
 <aside id="detail-panel" class="overlay-panel detail-overlay" aria-label="Details zum Auftritt" hidden><div class="detail-top"><span>Auftrittsort</span><button id="close-detail" type="button" class="close-panel" aria-label="Auftrittsdetails schließen">×</button></div><div id="detail" class="detail-pane"></div></aside>
 </div>

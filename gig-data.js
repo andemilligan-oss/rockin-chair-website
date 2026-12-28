@@ -1125,14 +1125,14 @@ window.ROCKIN_GIGS = [
   },
   {
     "id": "stehla",
-    "name": "Stehla",
-    "town": "Stehla, Arzberg (Nordsachsen)",
+    "name": "Strehla",
+    "town": "Strehla (Landkreis Meißen)",
     "address": "",
-    "lat": 51.4944,
-    "lng": 13.18497,
+    "lat": 51.35248,
+    "lng": 13.2266,
     "precision": "town",
     "type": "Veranstaltung",
-    "geoSource": "https://www.geonames.org/2829096/stehla.html",
+    "geoSource": "https://www.geonames.org/2826033/strehla.html",
     "gigs": [
       {
         "slot": "stehla-1",
@@ -1286,26 +1286,25 @@ window.ROCKIN_GIGS = [
       {
         "date": "2022-08-11",
         "source": "Band bestätigt · handschriftliches Bandarchiv",
-        "note": "Genaue Spielstätte noch offen. Neben Arnsdorf steht in der Liste möglicherweise „Gauernitz“; Bedeutung noch zu klären."
+        "note": "Genaue Spielstätte noch offen. Das Datum 11.08.2022 stammt aus der handschriftlichen Liste."
       }
     ]
   },
   {
     "id": "dresden-bikerfest",
-    "name": "Biker-/Bierfest Dresden?",
-    "town": "Dresden",
+    "name": "Bikerfest Dresden-Klotzsche",
+    "town": "Dresden-Klotzsche",
     "address": "",
-    "lat": 51.05089,
-    "lng": 13.73832,
-    "precision": "uncertain",
+    "lat": 51.11053,
+    "lng": 13.76862,
+    "precision": "town",
     "type": "Fest",
-    "geoSource": "https://www.geonames.org/2935022/dresden.html",
+    "geoSource": "https://www.geonames.org/2887366/klotzsche.html",
     "gigs": [
       {
         "date": "2023-04-29",
-        "source": "Handschriftliches Bandarchiv · prüfen",
-        "pending": true,
-        "note": "Eintrag mit Fragezeichen; Veranstaltungsname und Auftritt noch nicht bestätigt. Pin zeigt nur Dresden, nicht die Spielstätte."
+        "source": "Band bestätigt · handschriftliches Bandarchiv",
+        "note": "Bikerfest in Dresden-Klotzsche; genauer Veranstaltungsplatz noch offen."
       }
     ]
   },
@@ -1325,6 +1324,64 @@ window.ROCKIN_GIGS = [
         "source": "Handschriftliches Bandarchiv · prüfen",
         "pending": true,
         "note": "Handschriftlicher Hinweis „Nähe Görlitz?“; genauer Ort sowie Auftritt noch zu bestätigen. Pin zeigt nur die Region."
+      }
+    ]
+  },
+  {
+    "id": "thiendorf",
+    "name": "Thiendorf",
+    "town": "Thiendorf (Gemeindezentrum)",
+    "address": "",
+    "lat": 51.29375,
+    "lng": 13.74124,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/2822786/thiendorf.html",
+    "gigs": [
+      {
+        "slot": "thiendorf-1",
+        "date": "",
+        "source": "Band bestätigt",
+        "note": "Ein Auftritt direkt in Thiendorf, nicht in einem Ortsteil. Genaues Datum und Spielstätte offen."
+      }
+    ]
+  },
+  {
+    "id": "zwickau",
+    "name": "Zwickau",
+    "town": "Zwickau",
+    "address": "",
+    "lat": 50.72724,
+    "lng": 12.48839,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/2803560/zwickau.html",
+    "gigs": [
+      {
+        "slot": "zwickau-1",
+        "date": "",
+        "month": "2026-07",
+        "source": "Band bestätigt",
+        "note": "Auftritt im Juli 2026; genauer Tag und Spielstätte noch offen."
+      }
+    ]
+  },
+  {
+    "id": "gauernitz",
+    "name": "Gauernitz",
+    "town": "Gauernitz (Klipphausen)",
+    "address": "",
+    "lat": 51.11462,
+    "lng": 13.55617,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/2922283/gauernitz.html",
+    "gigs": [
+      {
+        "slot": "gauernitz-1",
+        "date": "",
+        "source": "Band bestätigt",
+        "note": "Auftritt in Gauernitz zwischen Dresden und Meißen; Datum und Spielstätte noch offen."
       }
     ]
   }
