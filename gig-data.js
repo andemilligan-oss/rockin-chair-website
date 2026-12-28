@@ -1251,5 +1251,25 @@ window.ROCKIN_GIGS = [
         "pending": true
       }
     ]
+  },
+  {
+    "id": "boehla",
+    "name": "Weinfest Böhla",
+    "town": "Böhla bei Ortrand (Schönfeld)",
+    "address": "",
+    "lat": 51.357222,
+    "lng": 13.791944,
+    "precision": "town",
+    "type": "Fest",
+    "geoSource": "https://de.wikipedia.org/wiki/B%C3%B6hla_b._Ortrand",
+    "archiveNote": "Vermutlich Hof- und Weinfest auf dem Hof der vergessenen Künste, Dorfstraße 27; genauer Spielort und Datum noch zu bestätigen.",
+    "gigs": [
+      {
+        "slot": "boehla-1",
+        "date": "",
+        "source": "Band bestätigt · handschriftliches Bandarchiv",
+        "note": "Weinfest Böhla; Datum offen."
+      }
+    ]
   }
 ];
