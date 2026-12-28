@@ -1271,5 +1271,61 @@ window.ROCKIN_GIGS = [
         "note": "Weinfest Böhla; Datum offen."
       }
     ]
+  },
+  {
+    "id": "arnsdorf",
+    "name": "Arnsdorf bei Dresden",
+    "town": "Arnsdorf (Landkreis Bautzen)",
+    "address": "",
+    "lat": 51.0942,
+    "lng": 13.99176,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/postal-codes/3576645",
+    "gigs": [
+      {
+        "date": "2022-08-11",
+        "source": "Band bestätigt · handschriftliches Bandarchiv",
+        "note": "Genaue Spielstätte noch offen. Neben Arnsdorf steht in der Liste möglicherweise „Gauernitz“; Bedeutung noch zu klären."
+      }
+    ]
+  },
+  {
+    "id": "dresden-bikerfest",
+    "name": "Biker-/Bierfest Dresden?",
+    "town": "Dresden",
+    "address": "",
+    "lat": 51.05089,
+    "lng": 13.73832,
+    "precision": "uncertain",
+    "type": "Fest",
+    "geoSource": "https://www.geonames.org/2935022/dresden.html",
+    "gigs": [
+      {
+        "date": "2023-04-29",
+        "source": "Handschriftliches Bandarchiv · prüfen",
+        "pending": true,
+        "note": "Eintrag mit Fragezeichen; Veranstaltungsname und Auftritt noch nicht bestätigt. Pin zeigt nur Dresden, nicht die Spielstätte."
+      }
+    ]
+  },
+  {
+    "id": "goerlitz-umgebung",
+    "name": "Auftritt im Raum Görlitz?",
+    "town": "Umgebung Görlitz",
+    "address": "",
+    "lat": 51.1503,
+    "lng": 14.9829,
+    "precision": "uncertain",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/6548602/goerlitz.html",
+    "gigs": [
+      {
+        "date": "2023-05-13",
+        "source": "Handschriftliches Bandarchiv · prüfen",
+        "pending": true,
+        "note": "Handschriftlicher Hinweis „Nähe Görlitz?“; genauer Ort sowie Auftritt noch zu bestätigen. Pin zeigt nur die Region."
+      }
+    ]
   }
 ];
