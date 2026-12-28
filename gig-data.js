@@ -548,6 +548,11 @@ window.ROCKIN_GIGS = [
       {
         "date": "2023-02-25",
         "source": "Archivbeleg"
+      },
+      {
+        "date": "2020-02-01",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Auftritt im Kulturbahnhof."
       }
     ]
   },
@@ -582,12 +587,13 @@ window.ROCKIN_GIGS = [
       {
         "date": "2023-07-01",
         "note": "Luga-Fest",
-        "source": "Archivbeleg"
+        "source": "Archivbeleg · Handschriftliches Bandarchiv"
       },
       {
-        "date": "2022-07-09",
-        "note": "Luga-Fest",
-        "source": "Archivbeleg"
+        "date": "",
+        "note": "Luga-Fest · Handschrift: 08.07.2022; bisheriger Archivbeleg: 09.07.2022. Abweichung prüfen; nicht doppelt gezählt.",
+        "source": "Handschriftliches Bandarchiv · Archivbeleg",
+        "slot": "luga-2022-07-09"
       }
     ]
   },
@@ -625,7 +631,7 @@ window.ROCKIN_GIGS = [
         "date": "2025-08-16",
         "time": "20:00–23:00",
         "note": "Motorradtreffen",
-        "source": "Terminplan"
+        "source": "Terminplan · Handschriftliches Bandarchiv"
       }
     ]
   },
@@ -689,12 +695,6 @@ window.ROCKIN_GIGS = [
         "source": "Terminplan",
         "pending": true,
         "note": "Spielstätte noch zuzuordnen; nicht zusätzlich zu den bestätigten Auftritten gezählt."
-      },
-      {
-        "date": "2022-07-01",
-        "note": "Sportfest · Spielstätte noch zuzuordnen; nicht zusätzlich zu den bestätigten Auftritten gezählt.",
-        "source": "Archivbeleg",
-        "pending": true
       }
     ]
   },
@@ -786,6 +786,12 @@ window.ROCKIN_GIGS = [
         "date": "2019-09-07",
         "note": "Schützenfest",
         "source": "Archivbeleg"
+      },
+      {
+        "date": "2018-03-17",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Döllingen? Auf der Liste mit Fragezeichen; gleiches Datum wie erster Auftritt im Dorfkrug Frauwalde. Noch nicht bestätigt.",
+        "pending": true
       }
     ]
   },
@@ -860,12 +866,14 @@ window.ROCKIN_GIGS = [
       {
         "slot": "ponickau-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Laut Bandarchiv: zweiter Auftritt der Band."
       },
       {
         "slot": "ponickau-2",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Gemeindehaus · Datum aus Handschrift gelesen (03.01.2019; bei Bedarf prüfen)."
       },
       {
         "date": "2025-09-14",
@@ -873,6 +881,22 @@ window.ROCKIN_GIGS = [
         "note": "Festumzug (Mottowagen); Bandauftritt noch zu bestätigen.",
         "source": "Terminplan · prüfen",
         "pending": true
+      },
+      {
+        "date": "2022-06-15",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Gemeindehaus"
+      },
+      {
+        "date": "2022-12-22",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Brunnenstraße"
+      },
+      {
+        "slot": "ponickau-brunnenstrasse-2022-1",
+        "date": "",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Brunnenstraße · Monatsangabe auf der Liste überschrieben; gelesen als 01.02.2022. Bitte prüfen."
       }
     ]
   },
@@ -890,12 +914,13 @@ window.ROCKIN_GIGS = [
       {
         "slot": "groeditz-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Weihnachtsmarkt"
       },
       {
         "slot": "groeditz-2",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv"
       }
     ]
   },
@@ -933,8 +958,13 @@ window.ROCKIN_GIGS = [
       {
         "slot": "frauwalde-dorfkrug-1",
         "date": "",
-        "source": "Band bestätigt",
-        "note": "Archivhinweis: Konzertvideo aus Februar 2023; genaues Datum offen."
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Konzert im Dorfkrug; Archivhinweis auf Konzertvideo aus Februar 2023."
+      },
+      {
+        "date": "2018-03-17",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Erster Auftritt der Band laut handschriftlicher Liste."
       }
     ]
   },
@@ -952,7 +982,7 @@ window.ROCKIN_GIGS = [
       {
         "slot": "tettau-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv"
       }
     ]
   },
@@ -970,8 +1000,8 @@ window.ROCKIN_GIGS = [
       {
         "slot": "sacka-woodstock-1",
         "date": "",
-        "source": "Band bestätigt",
-        "note": "Woodstock-Festival; genauer Auftrittstermin noch offen."
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Woodstock-Festival – Datum laut handschriftlicher Liste."
       }
     ]
   },
@@ -989,12 +1019,14 @@ window.ROCKIN_GIGS = [
       {
         "slot": "eiscafe-ortrand-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Auftritt in der Eisdiele."
       },
       {
         "slot": "eiscafe-ortrand-2",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Auftritt in der Eisdiele."
       }
     ]
   },
@@ -1008,12 +1040,19 @@ window.ROCKIN_GIGS = [
     "precision": "approx",
     "type": "Gasthof",
     "geoSource": "https://richters-gasthof.de/kontakt/",
-    "archiveNote": "Frühere Archiveinträge aus Großkmehlen: 01.07.2022 (Sportfest) und 12.09.2025 (20–22 Uhr). Zuordnung zu den einzelnen Spielorten noch offen.",
+    "archiveNote": "Der Archivtermin am 01.07.2022 ist dem Sportplatz zugeordnet. 12.09.2025 (20–22 Uhr): genaue Spielstätte noch offen.",
     "gigs": [
       {
         "slot": "richters-gasthof-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Band bestätigt",
+        "note": "Erster Auftritt; Datum noch offen."
+      },
+      {
+        "slot": "richters-gasthof-2",
+        "date": "",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Zweiter Auftritt laut Bandarchiv."
       }
     ]
   },
@@ -1027,12 +1066,13 @@ window.ROCKIN_GIGS = [
     "precision": "approx",
     "type": "Sportfest",
     "geoSource": "https://onlinestreet.de/strassen/Am%2BViehweg.Gro%C3%9Fkmehlen.1053169.html",
-    "archiveNote": "Frühere Archiveinträge aus Großkmehlen: 01.07.2022 (Sportfest) und 12.09.2025 (20–22 Uhr). Zuordnung zu den einzelnen Spielorten noch offen.",
+    "archiveNote": "Der Archivtermin am 01.07.2022 ist dem Sportplatz zugeordnet. 12.09.2025 (20–22 Uhr): genaue Spielstätte noch offen.",
     "gigs": [
       {
         "slot": "kleinkmehlen-sportplatz-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv · Archivbeleg",
+        "note": "Sportfest; bisher Großkmehlen zugeordnet, jetzt dem Sportplatz zugewiesen."
       },
       {
         "slot": "kleinkmehlen-sportplatz-2",
@@ -1056,12 +1096,12 @@ window.ROCKIN_GIGS = [
     "precision": "approx",
     "type": "Veranstaltung",
     "geoSource": "https://mapcarta.com/de/W135076510",
-    "archiveNote": "Frühere Archiveinträge aus Großkmehlen: 01.07.2022 (Sportfest) und 12.09.2025 (20–22 Uhr). Zuordnung zu den einzelnen Spielorten noch offen.",
+    "archiveNote": "Der Archivtermin am 01.07.2022 ist dem Sportplatz zugeordnet. 12.09.2025 (20–22 Uhr): genaue Spielstätte noch offen.",
     "gigs": [
       {
         "slot": "kleinkmehlen-feuerwehr-1",
         "date": "",
-        "source": "Band bestätigt"
+        "source": "Handschriftliches Bandarchiv"
       }
     ]
   },
@@ -1098,6 +1138,117 @@ window.ROCKIN_GIGS = [
         "slot": "stehla-1",
         "date": "",
         "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "weinberg-ortrand",
+    "name": "Weinberg (Ortrand)",
+    "town": "Ortrand",
+    "address": "",
+    "lat": 51.3761,
+    "lng": 13.7577,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://mapcarta.com/de/25446936",
+    "gigs": [
+      {
+        "slot": "weinberg-ortrand-1",
+        "date": "",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Weinberg laut Bandarchiv; Datum und genauer Spielort noch offen."
+      }
+    ]
+  },
+  {
+    "id": "grossenhain-restaurant",
+    "name": "Großenhain – Restaurant",
+    "town": "Großenhain",
+    "address": "",
+    "lat": 51.29118,
+    "lng": 13.53172,
+    "precision": "town",
+    "type": "Restaurant",
+    "geoSource": "https://mapcarta.com/18178938",
+    "gigs": [
+      {
+        "slot": "grossenhain-restaurant-1",
+        "date": "",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Restaurantname schwer lesbar; genaue Spielstätte noch offen. Monatsangabe gelesen als Juli."
+      }
+    ]
+  },
+  {
+    "id": "koenigsbrueck",
+    "name": "Königsbrück",
+    "town": "Königsbrück",
+    "address": "",
+    "lat": 51.26451,
+    "lng": 13.9054,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://mapcarta.com/de/18117498",
+    "gigs": [
+      {
+        "date": "2020-10-17",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Genauer Spielort noch offen."
+      }
+    ]
+  },
+  {
+    "id": "dresden-kaditz",
+    "name": "Dresden-Kaditz",
+    "town": "Dresden-Kaditz",
+    "address": "",
+    "lat": 51.0827,
+    "lng": 13.6849,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://onlinestreet.de/orte/dresden/karte/Kaditz",
+    "gigs": [
+      {
+        "date": "2022-05-01",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Genauer Spielort noch offen."
+      }
+    ]
+  },
+  {
+    "id": "schloss-schoenfeld",
+    "name": "Schloss Schönfeld",
+    "town": "Schönfeld bei Großenhain",
+    "address": "Straße der Jugend 1",
+    "lat": 51.30403,
+    "lng": 13.70887,
+    "precision": "venue",
+    "type": "Schloss",
+    "geoSource": "https://mapcarta.com/de/W158186818",
+    "gigs": [
+      {
+        "date": "2022-08-01",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Auftritt im Schloss Schönfeld (Zuordnung zu Schönfeld bei Großenhain)."
+      }
+    ]
+  },
+  {
+    "id": "freibad-ortrand",
+    "name": "Freibad Ortrand",
+    "town": "Ortrand",
+    "address": "",
+    "lat": 51.37267,
+    "lng": 13.78025,
+    "precision": "venue",
+    "type": "Freibad",
+    "geoSource": "https://mapcarta.com/de/W180872741",
+    "gigs": [
+      {
+        "date": "2020-08-01",
+        "source": "Handschriftliches Bandarchiv",
+        "note": "Datum und Auftritt in der handschriftlichen Liste mit Fragezeichen versehen.",
+        "pending": true
       }
     ]
   }
