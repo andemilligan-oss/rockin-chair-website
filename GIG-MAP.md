@@ -1,0 +1,11 @@
+# Gig-Karte
+
+`gig-map.html` ist eine separate Seite der bestehenden Band-Website. Sie nutzt Leaflet, MarkerCluster und OpenStreetMap. `gig-data.js` enthält die öffentlichen Auftrittsdaten; kein Zugriff auf den privaten Terminplan ist beim Laden erforderlich.
+
+## Datenpflege
+
+Der Stand vom 28.12.2026 beruht auf dem Terminplan 2025–2027 (nur vergangene Termine) und älteren Auftrittsunterlagen 2019–2024. Die Karte ist kein lückenloser Nachweis für jedes Jahr. Keine Gagen, privaten Namen, Kontaktdaten oder Privatadressen wurden übernommen. Spielortpositionen ohne genaue Koordinaten sind als `approx` oder `town` markiert; Naumburg ist als `uncertain` gekennzeichnet. Die Daten haben pro Ort eine öffentliche geografische Quelle. Ungeprüfte Bandauftritte sind `pending: true` und standardmäßig ausgeblendet. Für weitere Termine das `gigs`-Array ergänzen, Datum `YYYY-MM-DD` und ggf. Uhrzeit/Notiz eintragen. Keine zukünftigen oder abgesagten Termine hinzufügen.
+
+## Fotos
+
+Auf der Karte einen Pin und ein Datum wählen. `Foto hinzufügen` öffnet die eigene Bildauswahl, verkleinert das Bild und speichert eine JPG-Vorschau lokal im Browser. `JPG herunterladen` lädt die automatisch benannte Datei herunter. In GitHub unter `photos/` hochladen und committen. Nach dem Pages-Update wird das Foto öffentlich angezeigt. Ein lokaler Entwurf allein ist nicht öffentlich und wird nicht auf andere Geräte synchronisiert. Fotos können über GitHub ersetzt oder entfernt werden.
