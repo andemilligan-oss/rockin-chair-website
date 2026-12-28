@@ -674,7 +674,7 @@ window.ROCKIN_GIGS = [
   },
   {
     "id": "grosskmehlen",
-    "name": "Großkmehlen",
+    "name": "Großkmehlen – Zuordnung offen",
     "town": "Großkmehlen",
     "address": "",
     "lat": 51.37901,
@@ -686,12 +686,15 @@ window.ROCKIN_GIGS = [
       {
         "date": "2025-09-12",
         "time": "20:00–22:00",
-        "source": "Terminplan"
+        "source": "Terminplan",
+        "pending": true,
+        "note": "Spielstätte noch zuzuordnen; nicht zusätzlich zu den bestätigten Auftritten gezählt."
       },
       {
         "date": "2022-07-01",
-        "note": "Sportfest",
-        "source": "Archivbeleg"
+        "note": "Sportfest · Spielstätte noch zuzuordnen; nicht zusätzlich zu den bestätigten Auftritten gezählt.",
+        "source": "Archivbeleg",
+        "pending": true
       }
     ]
   },
@@ -990,6 +993,109 @@ window.ROCKIN_GIGS = [
       },
       {
         "slot": "eiscafe-ortrand-2",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "richters-gasthof",
+    "name": "Richters Gasthof",
+    "town": "Großkmehlen / Kleinkmehlen",
+    "address": "Am Anger 15",
+    "lat": 51.37901,
+    "lng": 13.72501,
+    "precision": "approx",
+    "type": "Gasthof",
+    "geoSource": "https://richters-gasthof.de/kontakt/",
+    "archiveNote": "Frühere Archiveinträge aus Großkmehlen: 01.07.2022 (Sportfest) und 12.09.2025 (20–22 Uhr). Zuordnung zu den einzelnen Spielorten noch offen.",
+    "gigs": [
+      {
+        "slot": "richters-gasthof-1",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "kleinkmehlen-sportplatz",
+    "name": "Sportplatz Kleinkmehlen",
+    "town": "Großkmehlen · SV Aufbau",
+    "address": "Am Viehweg 1a",
+    "lat": 51.37896,
+    "lng": 13.72768,
+    "precision": "approx",
+    "type": "Sportfest",
+    "geoSource": "https://onlinestreet.de/strassen/Am%2BViehweg.Gro%C3%9Fkmehlen.1053169.html",
+    "archiveNote": "Frühere Archiveinträge aus Großkmehlen: 01.07.2022 (Sportfest) und 12.09.2025 (20–22 Uhr). Zuordnung zu den einzelnen Spielorten noch offen.",
+    "gigs": [
+      {
+        "slot": "kleinkmehlen-sportplatz-1",
+        "date": "",
+        "source": "Band bestätigt"
+      },
+      {
+        "slot": "kleinkmehlen-sportplatz-2",
+        "date": "",
+        "source": "Band bestätigt"
+      },
+      {
+        "slot": "kleinkmehlen-sportplatz-3",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "kleinkmehlen-feuerwehr",
+    "name": "Feuerwehr Kleinkmehlen",
+    "town": "Kleinkmehlen, Großkmehlen",
+    "address": "Elsterwerdaer Straße",
+    "lat": 51.37705,
+    "lng": 13.74132,
+    "precision": "approx",
+    "type": "Veranstaltung",
+    "geoSource": "https://mapcarta.com/de/W135076510",
+    "archiveNote": "Frühere Archiveinträge aus Großkmehlen: 01.07.2022 (Sportfest) und 12.09.2025 (20–22 Uhr). Zuordnung zu den einzelnen Spielorten noch offen.",
+    "gigs": [
+      {
+        "slot": "kleinkmehlen-feuerwehr-1",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "gorden",
+    "name": "Gorden",
+    "town": "Gorden-Staupitz bei Lauchhammer",
+    "address": "",
+    "lat": 51.53396,
+    "lng": 13.62883,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://mapcarta.com/de/18183746",
+    "gigs": [
+      {
+        "slot": "gorden-1",
+        "date": "",
+        "source": "Band bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "stehla",
+    "name": "Stehla",
+    "town": "Stehla, Arzberg (Nordsachsen)",
+    "address": "",
+    "lat": 51.4944,
+    "lng": 13.18497,
+    "precision": "town",
+    "type": "Veranstaltung",
+    "geoSource": "https://www.geonames.org/2829096/stehla.html",
+    "gigs": [
+      {
+        "slot": "stehla-1",
         "date": "",
         "source": "Band bestätigt"
       }
