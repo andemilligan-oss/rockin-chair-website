@@ -215,3 +215,8 @@ summary{color:#d9cbb9}
 .overlay-panel,.venues-pane.overlay-panel,.detail-overlay{max-height:min(56dvh,calc(100% - 96px))}
 .atlas-stats{gap:16px}
 }
+
+/* Keep the pushpin graphic still; selection changes only its highlight. */
+.pin-wrap,.pin-wrap.selected{transform:none;transition:none}
+.venue{grid-template-columns:1fr}
+.nearby-venues{margin:4px 0 15px;padding:8px 10px;border:1px solid var(--line);border-radius:8px}

@@ -6,15 +6,15 @@
 <meta name="description" content="Die Konzertgeschichte von Rockin’ Chair – alle dokumentierten Auftrittsorte auf einer interaktiven Karte.">
 <meta name="theme-color" content="#181818">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="gig-map.css?v=12">
+<link rel="stylesheet" href="gig-map.css?v=13">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
-<script src="gig-data.js?v=11" defer></script><script src="gig-map.js?v=13" defer></script>
+<script src="gig-data.js?v=11" defer></script><script src="gig-map.js?v=14" defer></script>
 </head>
 <body>
-<header class="topbar atlas-topbar"><div class="brand-area"><a class="brand" href="index.html">Rockin<span>’</span> Chair<span>.</span></a><span class="header-divider" aria-hidden="true"></span><h1>ON THE ROAD<span>.</span></h1></div><div class="atlas-stats" aria-live="polite"><span class="stat"><strong id="gig-count">–</strong><small>Auftritte</small></span><span class="stat"><strong id="venue-count">–</strong><small>Spielorte</small></span></div><div class="map-toolbar"><button id="toggle-venues" type="button" class="toolbar-button" aria-expanded="false" aria-controls="venues-drawer"><span class="toolbar-symbol" aria-hidden="true">☰</span><span>Spielorte</span></button><button id="fit" type="button" class="toolbar-button fit-button" aria-label="Alle Pins zeigen" title="Alle Pins zeigen"><span class="toolbar-symbol" aria-hidden="true">⛶</span><span>Alle Pins</span></button></div></header>
+<header class="topbar atlas-topbar"><div class="brand-area"><a class="brand" href="index.html">Rockin<span>’</span> Chair<span>.</span></a><span class="header-divider" aria-hidden="true"></span><h1>ON THE ROAD<span>.</span></h1></div><div class="atlas-stats" aria-live="polite"><span class="stat"><strong id="venue-count">–</strong><small>Spielorte</small></span></div><div class="map-toolbar"><button id="toggle-venues" type="button" class="toolbar-button" aria-expanded="false" aria-controls="venues-drawer"><span class="toolbar-symbol" aria-hidden="true">☰</span><span>Spielorte</span></button><button id="fit" type="button" class="toolbar-button fit-button" aria-label="Alle Pins zeigen" title="Alle Pins zeigen"><span class="toolbar-symbol" aria-hidden="true">⛶</span><span>Alle Pins</span></button></div></header>
 <main class="map-main">
 <div class="atlas atlas-full" id="atlas">
-<div class="map-pane"><div id="map" aria-label="Interaktive Auftrittskarte"></div><div id="map-fallback" hidden>Die Karte konnte nicht geladen werden. Die Auftrittsorte sind über „Spielorte“ verfügbar.</div><div class="map-key"><span class="dot exact"></span> Spielort <span class="dot approximate"></span> Ungefähre Lage <span class="dot check"></span> Zu prüfen <span class="pin-explain">Linien zeigen die genaue Pin-Zuordnung</span></div></div>
+<div class="map-pane"><div id="map" aria-label="Interaktive Auftrittskarte"></div><div id="map-fallback" hidden>Die Karte konnte nicht geladen werden. Die Auftrittsorte sind über „Spielorte“ verfügbar.</div><div class="map-key"><span class="dot exact"></span> Spielort <span class="dot approximate"></span> Ungefähre Lage <span class="dot check"></span> Zu prüfen </div></div>
 <section class="filters map-controls" aria-label="Karte filtern">
 <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Spielort oder Stadt suchen…" aria-label="Spielort oder Stadt suchen"></label>
 <label class="pending-label"><input id="pending" type="checkbox" aria-label="Ungeprüfte Einträge anzeigen"> <span>Ungeprüfte<span class="pending-word"> anzeigen</span></span></label>

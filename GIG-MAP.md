@@ -12,8 +12,12 @@ Auf der Karte einen Pin und den gewünschten Auftritt wählen. `Foto hinzufügen
 
 ## Noch nicht datierte Auftritte
 
-Bestätigte Auftritte ohne Datum sind mit einem stabilen `slot` und leerem `date` erfasst. Sie zählen im Gesamtarchiv. Die Suche auf der Karte bezieht sich nur auf Spielorte; die Auftrittsdaten sind in den jeweiligen Ortsdetails auswählbar. Im Detailbereich Datum auswählen und speichern; ein Entwurf bleibt lokal. Mit „Datumsdatei herunterladen“ die Datei `gig-dates.json` herunterladen, im Hauptordner des Repositorys ersetzen und committen. Alternativ direkt die JSON-Datei ergänzen (`"slot-id": "YYYY-MM-DD"`). Keine zukünftigen Auftritte eintragen. Fotos dieser Auftritte verwenden die stabile Slot-ID statt des Datums, damit sie nach Ergänzung eines Datums erhalten bleiben. Der Termin Frauwalde 29.08.2026 bleibt bis zur Zuordnung zur Feuerwehr oder zum Dorfkrug ungeprüft und wird nicht zusätzlich gezählt.
+Bestätigte Auftritte ohne Datum sind mit einem stabilen `slot` und leerem `date` erfasst. Sie bleiben im Gesamtarchiv erhalten. Die Karte zeigt Spielorte, keine Gesamtzahl von Auftritten und keine Auftrittsdaten. Die einzelnen Erinnerungen sind im Ortsdetail auswählbar. Zur Datumspflege direkt die Datei `gig-dates.json` ergänzen (`"slot-id": "YYYY-MM-DD"`). Keine zukünftigen Auftritte eintragen. Fotos dieser Auftritte verwenden die stabile Slot-ID statt des Datums, damit sie nach Ergänzung eines Datums erhalten bleiben. Der Termin Frauwalde 29.08.2026 bleibt bis zur Zuordnung zur Feuerwehr oder zum Dorfkrug ungeprüft und wird nicht zusätzlich gezählt.
 
 ## Offene Archivhinweise
 
-Noch nicht zugeordnete Datumsnotizen sind in `gig-archive-notes.json` erhalten; sie werden nicht als Spielort dargestellt oder als bestätigte Auftritte gezählt. Alle Dateien im öffentlichen Repository und die angezeigten Auftrittsdaten bleiben öffentlich zugänglich.
+Noch nicht zugeordnete Datumsnotizen sind in `gig-archive-notes.json` erhalten; sie werden nicht als Spielort dargestellt oder als bestätigte Auftritte gezählt. Alle Dateien im öffentlichen Repository bleiben öffentlich zugänglich.
+
+## Kartenansicht
+
+Pins bleiben an ihren gespeicherten geografischen Koordinaten, sie werden nicht für eine kollisionsfreie Übersicht verschoben. Nahe oder überlappende Spielorte sind durch Zoomen, über die Spielortliste oder über „Weitere nahe Spielorte“ in der Detailansicht erreichbar. Die Positionen ohne genaue Spielstätte bleiben als ungefähre Lage gekennzeichnet.
